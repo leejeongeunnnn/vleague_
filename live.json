@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-06",
+ "updated_at": "2026-12-06 04:33:22",
+ "source": "KOVO",
+ "games": [
+  {
+   "gid": "20261206023M63",
+   "date": "2026-12-06",
+   "time": "14:00",
+   "kind": "regular",
+   "series": "",
+   "home": "현대캐피탈",
+   "away": "대한항공",
+   "venue": "천안유관순체육관",
+   "state": "scheduled",
+   "status": ""
+  }
+ ],
+ "relay": {}
+}
