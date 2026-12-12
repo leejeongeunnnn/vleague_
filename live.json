@@ -1,0 +1,20 @@
+{
+ "date": "2026-12-13",
+ "updated_at": "2026-12-13 02:57:56",
+ "source": "KOVO",
+ "games": [
+  {
+   "gid": "20261213023M75",
+   "date": "2026-12-13",
+   "time": "14:00",
+   "kind": "regular",
+   "series": "",
+   "home": "대한항공",
+   "away": "OK저축은행",
+   "venue": "인천계양체육관",
+   "state": "scheduled",
+   "status": ""
+  }
+ ],
+ "relay": {}
+}
