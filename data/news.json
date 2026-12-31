@@ -1,17 +1,6 @@
 {
  "items": [
   {
-   "title": "현대캐피탈 우리카드 완파…2위로 올라섰다",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83UGdEcjNWdFZrZS1jUmYwdlA4b3hxLXBvLW5kb1EweTBscmRxSzZSZVhneDRxVTQ1YzNWdEk0bFlnU0pZR1QzdzVyMA?oc=5",
-   "source": "재경일보",
-   "time": "01/01 00:41",
-   "ts": 1798731660.0,
-   "teams": [
-    "현대캐피탈",
-    "우리카드"
-   ]
-  },
-  {
    "title": "'꽃사슴 은퇴식 날 명승부' 도로공사, 현대건설 꺾고 5연승+1위 질주…현대캐피탈은 2위로 점프",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QYmlvam5tczNzeW9GdVRMTl9Bb3J1Z01ac2tkaDFfOHROZHhhaHA3WnVNWGJTaGE3MWh6aWw5dm9EVWpubHBJYnVsTi1nanNyNlVuUw?oc=5",
    "source": "노컷뉴스",
@@ -310,17 +299,6 @@
    ]
   },
   {
-   "title": "[게임노트] '26점 쇼 타임' 한국전력, OK저축은행에 3-0 완승으로 4연승 선두 질주(26-12-30)",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FcmhuRlpGaFdwMUtZcGl2ZlA2SVU4bjN5TVBkdUhLWXl0d0J4MFFKRndwTkI0LXNjZEJtaTZTV2x2MzRrWE9UMTJjU1hhTElyNXpNbngxRWpFYkZhMFM4b0ZPVzg3ZnBzVEZWQUQxLXB1NURhUEE?oc=5",
-   "source": "스포츠타임스",
-   "time": "12/31 06:51",
-   "ts": 1798667467.0,
-   "teams": [
-    "한국전력",
-    "OK저축은행"
-   ]
-  },
-  {
    "title": "'와 미쳤다' 한국전력 이러다 진짜 우승까지 가나…그러나 배구도사 만족이 없다 \"내 눈에는 아직 부족하다, 다시 보완해야 한다\"",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LcGotR05oU0lxNm9LUHZvTGFrVXFnN3Vhdm9PdExrSjhLZm1iSThmN194Nmx2WWFSRnNLbXI5UlRJTFdMb1AxQVRhT0ZMLWxNaXlFa2x4MWVTWXRoZXUxZg?oc=5",
    "source": "마이데일리",
@@ -406,6 +384,27 @@
    "source": "데일리스포츠한국",
    "time": "12/30 23:37",
    "ts": 1798641455.0,
+   "teams": [
+    "한국전력",
+    "OK저축은행"
+   ]
+  },
+  {
+   "title": "’구단 해체 논란’ OK저축은행 3연패…IBK는 정관장 제압",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QalBLamsydW10Y2c2TEgxelg4Tlc1bWN1bWhJSHY1cUY1OERTZ2JQWG5mdThDZTNXLW1oZUt0bTR3WGticEdiend5WDllaE5idUE1ZEZReGNSdXllVmppQk9fakNQMkE?oc=5",
+   "source": "연합뉴스TV",
+   "time": "12/30 23:35",
+   "ts": 1798641300.0,
+   "teams": [
+    "OK저축은행"
+   ]
+  },
+  {
+   "title": "'구단 해체 위협 논란' OK저축은행 3연패...한국전력은 4연승",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2dEJoZXl6akIzNU9wVURVU2lhSlNjVEVsU0U1Qjc0SXBlR2dtbTUyV2Z3cFQ4NWlXbHpFcjBIYkd2b1ZCUXQtcnYyNlM4N3k5aUFWb1AyTE5XbGl5endaUC1KdnpESXpUbkNubGtZeEZ4Rl8zM0E?oc=5",
+   "source": "YTN",
+   "time": "12/30 23:33",
+   "ts": 1798641180.0,
    "teams": [
     "한국전력",
     "OK저축은행"
